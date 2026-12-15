@@ -1,0 +1,36 @@
+.container {
+    grid-template-columns: 50% 50%;
+    grid-template-areas: 
+    "header header"
+    "main aside"
+    "footer footer";
+    display: grid
+}
+
+.header {
+    grid-area: header;
+    height: 200px;
+    background-color: red;
+}
+
+.main {
+    grid-area: main;
+    height: 200px;
+    background-color: blue;
+}
+
+aside {
+    grid-area: aside;
+    height: 200px;
+    background-color: green;
+}
+
+footer {
+    grid-area: footer   ;
+    height: 200px;
+    background-color: yellow;
+}
+
+form {
+    margin: 50px;
+}
