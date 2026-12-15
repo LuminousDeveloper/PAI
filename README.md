@@ -69,7 +69,8 @@ PAI/
 ├── zadanie 26 - CSS Grid/
 ├── zadanie 27 - JS/
 ├── zadanie 28 - JS/
-└── zadanie 29 - JS/
+├── zadanie 29 - JS/
+└── zadanie 30 - PHP/
 ```
 
 Każdy katalog zawiera pliki potrzebne do uruchomienia danego zadania. Pełna lista znajduje się poniżej.
@@ -79,13 +80,13 @@ Każdy katalog zawiera pliki potrzebne do uruchomienia danego zadania. Pełna li
 | Obszar | Zadania | Tematyka |
 |---|---|---|
 | Git | 1–2 | praca z repozytorium, struktura katalogów, commitowanie |
-| PHP | 3–12, 14–21, 23–24 | podstawy PHP, include, połączenie z bazą, operacje CRUD |
+| PHP | 3–12, 14–21, 23–24, 30 | podstawy PHP, include, połączenie z bazą, operacje CRUD |
 | JavaScript | 13, 27–29 | logika po stronie klienta i interakcje |
 | HTML + CSS | 22 | struktura strony i stylowanie |
 | CSS Grid | 25–26 | layouty oparte na siatce |
 
 <details>
-<summary><strong>Pełna lista katalogów (1–29)</strong></summary>
+<summary><strong>Pełna lista katalogów (1–30)</strong></summary>
 
 | # | Katalog | Technologia |
 |---:|---|---|
@@ -118,6 +119,7 @@ Każdy katalog zawiera pliki potrzebne do uruchomienia danego zadania. Pełna li
 | 27 | [zadanie 27 - JS](zadanie%2027%20-%20JS) | JavaScript |
 | 28 | [zadanie 28 - JS](zadanie%2028%20-%20JS) | JavaScript |
 | 29 | [zadanie 29 - JS](zadanie%2029%20-%20JS) | JavaScript |
+| 30 | [zadanie 30 - PHP](zadanie%2030%20-%20PHP) | PHP + baza danych |
 
 </details>
 
@@ -150,7 +152,7 @@ Otwórz plik `index.html` z wybranego katalogu bezpośrednio w przeglądarce lub
 
 ## Baza danych
 
-Zadania **19–21** oraz **24** korzystają z bazy danych MySQL/MariaDB.
+Zadania **19–21**, **24** oraz **30** korzystają z bazy danych MySQL/MariaDB.
 
 Przed uruchomieniem:
 
